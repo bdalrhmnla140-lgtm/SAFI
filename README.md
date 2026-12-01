@@ -13,7 +13,7 @@
 📦 **[View All Releases / صفحة الإصدارات](https://github.com/bdalrhmnla140-lgtm/SAFI/releases/latest)**
 
 - **Android Requirement:** Android 7.0 (API 24) or higher
-- **Size:** ~319 KB (ultra-lightweight)
+- **Size:** ~320 KB (ultra-lightweight)
 - **Package Name:** `com.safi.reelsblocker`
 
 ---
@@ -52,7 +52,7 @@
 | Field | Value |
 |---|---|
 | **Version** | `3.0` (`versionCode: 9`) |
-| **APK SHA-256** | `2898E7AEEC67E823A1E7A96BDC5814F7F7ED25C3FD9186049FC7315A2C53E59D` |
+| **APK SHA-256** | `4D28E93C5A073EB80CD532C651BE8405B79AE4D898FF80C7A0572508F7409996` |
 | **Signing Certificate SHA-256** | `1E:25:CC:BB:6C:93:21:AC:B3:82:C9:24:96:F5:17:6E:7B:11:F7:6C:AC:F8:09:37:9D:BF:07:F2:85:FC:AB:9A` |
 | **VirusTotal Report** | [View VirusTotal Analysis](https://www.virustotal.com/gui/file/785b05c6cfd0b65a3955d245d12fa0b7e3f5be53dc6a9f23c1f6024a0add6166) |
 
